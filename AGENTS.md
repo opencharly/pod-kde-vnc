@@ -12,7 +12,7 @@ Canonical files:
 - `kde-vnc.conf` — the sway drop-in: fullscreens the KWin window by its title (it has no
   app_id) and starts sway in passthrough mode so Plasma owns the keyboard.
 - `.agents/skills/kde-vnc/SKILL.md` — the skill body.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
 
 ## Load these skills first (R0)
